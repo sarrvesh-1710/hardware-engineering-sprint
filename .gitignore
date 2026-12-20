@@ -1,0 +1,17 @@
+# Simulator build output
+*.vcd
+*.fst
+*.vvp
+*.wlf
+*.log
+work/
+transcript
+sim_build/
+obj_dir/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
